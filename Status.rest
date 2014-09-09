@@ -4,17 +4,27 @@ Status
 rbm (Restricted Boltzmann Machine)
 ----------------------------------
 
-OK
+* OK
 
 dyn_rbm (Dynamic RBM)
 ---------------------
 
-OK
+* OK
 
 crbm (Convolutional RBM)
 ------------------------
 
-init_weights: NOK (Not implemented)
-Sparsity: NOK (Not working)
-Softmax: NOK (Not implemented)
-EXP: NOK (Not implemented)
+* init_weights: NOK (Not implemented)
+* Sparsity: NOK (Not working)
+* Softmax: NOK (Not implemented)
+* EXP: NOK (Not implemented)
+
+crbm_mp (C-RBM with Probabilistic Max Pooling)
+----------------------------------------------
+
+* init_weights: NOK (Not implemented)
+* Sparsity: NOK (Not working)
+* Softmax: NOK (Not implemented)
+* EXP: NOK (Not implemented)
+* RELU: NOK (Not working)
+* PCD: NOK (Not working)
