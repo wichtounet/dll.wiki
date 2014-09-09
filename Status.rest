@@ -1,12 +1,20 @@
 Status
 ======
 
-rbm
----
+rbm (Restricted Boltzmann Machine)
+----------------------------------
 
 OK
 
-dyn_rbm
--------
+dyn_rbm (Dynamic RBM)
+---------------------
 
 OK
+
+crbm (Convolutional RBM)
+------------------------
+
+init_weights: NOK (Not implemented)
+Sparsity: NOK (Not working)
+Softmax: NOK (Not implemented)
+EXP: NOK (Not implemented)
