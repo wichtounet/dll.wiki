@@ -14,17 +14,11 @@ dyn_rbm (Dynamic RBM)
 crbm (Convolutional RBM)
 ------------------------
 
-* init_weights: NOK (Not implemented)
-* Sparsity: NOK (Not working)
-* Softmax: NOK (Not implemented)
-* EXP: NOK (Not implemented)
+* OK
+* No fine-tuning for now
 
 crbm_mp (C-RBM with Probabilistic Max Pooling)
 ----------------------------------------------
 
-* init_weights: NOK (Not implemented)
-* Sparsity: NOK (Not working)
-* Softmax: NOK (Not implemented)
-* EXP: NOK (Not implemented)
-* RELU: NOK (Not working)
-* PCD: NOK (Not working)
+* OK
+* No fine-tuning for now
