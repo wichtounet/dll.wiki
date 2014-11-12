@@ -1,5 +1,31 @@
 Work in Progress
 
+# Compilation with g++ #
+
+For compile DLL with g++ you need the latest version (4.9) because DLL uses C++11 and C++14.
+
+_Some Linux distribution have an easy way to install g++-4.9._
+
+## make ##
+
+be careful if you have multiple version of g++. You can avoid some troubles if you specify g++-4.9 in parameters like this
+
+```
+make CXX=g++-4.9 LD=g++-4.9
+```
+
+You can significally descrease the compilation's time by adding -jN (N is the number of cores you have)
+
+## Manually compile your code ##
+
+If you want to try to write your own code that use DLL, you can compile by hand with g++.
+
+Don't forget to add the include paths.
+
+```
+g++-4.9 main.cpp -I /path_to_dll/dll/include -I /path_to_dll/dll/etl/include -I /path_to_dll/dll/mnist/include -I /path_to_dll/dll/nice_svm/include -std=c++1y -fomit-frame-pointer -DNDEBUG
+```
+
 # Restricted Boltzmann machine #
 
 ## Use a simple Restricted Boltzmann machine for features extraction ##
