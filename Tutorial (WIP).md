@@ -1,8 +1,10 @@
 This documentation is a work in progress and is subject to change. 
 
-# Compilation with g++ #
+TODO: Note about dll_template
 
-To compile DLL with g++ you need the latest version (4.9) because DLL uses C++11 and C++14.
+# Compilation #
+
+To compile DLL, you need a recent compiler because of the extensive use of C++11 and C++14. For this reason, you need a least g++ 4.9 or clang 3.4. 
 
 _Some Linux distribution have an easy way to install g++-4.9._
 
@@ -14,7 +16,7 @@ You have to be careful if you have multiple version of g++. You can avoid some t
 make CXX=g++-4.9 LD=g++-4.9
 ```
 
-You can significally descrease the compilation's time by adding -jN (N is the number of cores you have)
+You can significally decrease the compilation's time by adding -jN (N being the number of cores you have) option to make. 
 
 ## Manually compile your code ##
 
