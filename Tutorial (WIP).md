@@ -1,14 +1,14 @@
-Work in Progress
+This documentation is a work in progress and is subject to change. 
 
 # Compilation with g++ #
 
-For compile DLL with g++ you need the latest version (4.9) because DLL uses C++11 and C++14.
+To compile DLL with g++ you need the latest version (4.9) because DLL uses C++11 and C++14.
 
 _Some Linux distribution have an easy way to install g++-4.9._
 
 ## make ##
 
-be careful if you have multiple version of g++. You can avoid some troubles if you specify g++-4.9 in parameters like this
+You have to be careful if you have multiple version of g++. You can avoid some troubles if you specify g++-4.9 in parameters like this:
 
 ```
 make CXX=g++-4.9 LD=g++-4.9
@@ -146,9 +146,9 @@ for(int i = 0; i < 100;i++)
 auto res = rbm.activation_probabilities(act);
 ```
 
-"res" is a vector of double
+where "res" is a vector of double.
 
-you can print this with a simple for
+you can print this with a simple for loop:
 
 ```Cpp
 for(auto x: res)
