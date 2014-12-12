@@ -2,6 +2,11 @@ This documentation is a work in progress and is subject to change.
 
 TODO: Note about dll_template
 
+# get DLL #
+
+DLL uses submodules, so you must add "--recursive" when you use git clone.
+Then, you can update DLL by type : "git submodule update --init --recursive"
+
 # Compilation #
 
 To compile DLL, you need a recent compiler because of the extensive use of C++11 and C++14. For this reason, you need a least g++ 4.9 or clang 3.4. 
