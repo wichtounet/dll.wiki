@@ -5,13 +5,15 @@ TODO: Note about dll_template
 # get DLL #
 
 DLL uses submodules, so you must add "--recursive" when you use git clone.
-Then, you can update DLL by type : "git submodule update --init --recursive"
+Then, you can update DLL by typing:
+
+```
+git submodule update --init --recursive
+```
 
 # Compilation #
 
 To compile DLL, you need a recent compiler because of the extensive use of C++11 and C++14. For this reason, you need a least g++ 4.9 or clang 3.4. 
-
-_Some Linux distribution have an easy way to install g++-4.9._
 
 ## make ##
 
@@ -21,7 +23,7 @@ You have to be careful if you have multiple version of g++. You can avoid some t
 make CXX=g++-4.9 LD=g++-4.9
 ```
 
-You can significally decrease the compilation's time by adding -jN (N being the number of cores you have) option to make. 
+You can significantly decrease the compilation's time by adding -jN (N being the number of cores you have) option to make. 
 
 ## Manually compile your code ##
 
@@ -49,38 +51,29 @@ Now we are able to create a RBM.
 ```Cpp
 dll::rbm_desc<100, 5>::rbm_t rbm;
 ```
-This rbm must be fill with samples of size 100, and the output will be of size 5.
+This rbm must be fill with input samples of 100 features and will produce output of 5 features.
 
-The input for train our rbm can be a vector of vector of double
+The input to train our RBM can be a vector of vector of double
+
 ```Cpp
 std::vector<std::vector<double>> v(200);
 ```
+
 In our case, we have 200 samples of "what your want"
 
-Then we can fill our top vector for reach something like 
+Then we can fill our top vector for reach something like
+
 ```
- v
-[v0]   -> vector of double, size of 100
-[v1]   -> vector of double, size of 100
-[...]  -> vector of double, size of 100
+v[v0]   -> vector of double, size of 100
+v[v1]   -> vector of double, size of 100
+v[...]  -> vector of double, size of 100
 v[199] -> vector of double, size of 100
 ```
-By example, we can use a simple lambda function
+
+Now, we are able to train our RBM with our training set (vector of vector that we just created)
 
 ```Cpp
-for_each(v.begin(), v.end(), [](auto &x)
-{
-    for(int i = 0; i < 100;i++)
-    {
-        x.push_back(0.1);
-    }
-});
-```
-
-Now, we are able to train our rbm with our training set (vector of vector that we just created)
-
-```Cpp
-rbm.train(v.begin(), v.end(),50);
+rbm.train(v.begin(), v.end(), 50);
 ```
 
 If you compile and run this code, you will have something like that of the screen
@@ -142,7 +135,7 @@ epoch 49 - Reconstruction error: 0.00006 - Free energy: 4.394 - Sparsity: 0.9182
 Training took 4s
 ```
 
-We can now use this RBM for retreive features from a sample. 
+We can now use this RBM to retrieve features from a sample. 
 
 ```Cpp
 std::vector<double> act;
