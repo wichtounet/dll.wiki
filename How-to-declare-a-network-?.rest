@@ -61,3 +61,8 @@ Method 3 - Dynamic
     dbn->template layer_get<2>().batch_size = 25;
 
 In that case, the dimensions of the network are fully dynamic. You can change them at runtime (using a command line argument for instance). This is realy faster to compile than the method 1 and a bit faster to compile than the method 2. The runtime performance is in line with the method 2. 
+
+Assertions
+++++++++++
+
+When assertions are enabled (NDEBUG not set), the dynamic versions are really slower since the compiler cannot remove the assertions at compile time. There will be a ton of tests for dimensions access. 
